@@ -1,0 +1,107 @@
+--- a/index.html
++++ b/index.html
+@@ -4,6 +4,22 @@
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <title>TechFix — منصة الفنيين الموثقين</title>
++<meta name="description" content="TechFix منصة تربطك بمهندسين وفنيين موثقين لتركيب وصيانة كاميرات المراقبة والأقمار الصناعية والإنتركم والشبكات. اطلب خدمة، اختار المهندس المناسب، واعرف تفاصيل السعر قبل بدء العمل.">
++<link rel="canonical" href="https://techfixeg.surge.sh/">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="TechFix">
++<meta property="og:locale" content="ar_EG">
++<meta property="og:title" content="TechFix — منصة الفنيين الموثقين">
++<meta property="og:description" content="TechFix منصة تربطك بمهندسين وفنيين موثقين لتركيب وصيانة كاميرات المراقبة والأقمار الصناعية والإنتركم والشبكات. اطلب خدمة، اختار المهندس المناسب، واعرف تفاصيل السعر قبل بدء العمل.">
++<meta property="og:url" content="https://techfixeg.surge.sh/">
++<meta property="og:image" content="https://techfixeg.surge.sh/assets/brand/logo-app.png">
++<meta property="og:image:width" content="276">
++<meta property="og:image:height" content="280">
++<meta property="og:image:alt" content="شعار TechFix">
++<meta name="twitter:card" content="summary">
++<meta name="twitter:title" content="TechFix — منصة الفنيين الموثقين">
++<meta name="twitter:description" content="TechFix منصة تربطك بمهندسين وفنيين موثقين لتركيب وصيانة كاميرات المراقبة والأقمار الصناعية والإنتركم والشبكات. اطلب خدمة، اختار المهندس المناسب، واعرف تفاصيل السعر قبل بدء العمل.">
++<meta name="twitter:image" content="https://techfixeg.surge.sh/assets/brand/logo-app.png">
+ <link rel="icon" href="assets/brand/favicon.png">
+ <link rel="stylesheet" href="css/techfix.css">
+ </head>
+--- a/early.html
++++ b/early.html
+@@ -5,6 +5,21 @@
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <title>التسجيل المبكر — TechFix</title>
+ <meta name="description" content="سجل بياناتك في TechFix كعميل أو مهندس قبل الإطلاق، وتوصل إلى فريق TechFix على واتساب.">
++<link rel="canonical" href="https://techfixeg.surge.sh/early.html">
++<meta property="og:type" content="website">
++<meta property="og:site_name" content="TechFix">
++<meta property="og:locale" content="ar_EG">
++<meta property="og:title" content="التسجيل المبكر — TechFix">
++<meta property="og:description" content="سجل بياناتك في TechFix كعميل أو مهندس قبل الإطلاق، وتوصل إلى فريق TechFix على واتساب.">
++<meta property="og:url" content="https://techfixeg.surge.sh/early.html">
++<meta property="og:image" content="https://techfixeg.surge.sh/assets/brand/logo-app.png">
++<meta property="og:image:width" content="276">
++<meta property="og:image:height" content="280">
++<meta property="og:image:alt" content="شعار TechFix">
++<meta name="twitter:card" content="summary">
++<meta name="twitter:title" content="التسجيل المبكر — TechFix">
++<meta name="twitter:description" content="سجل بياناتك في TechFix كعميل أو مهندس قبل الإطلاق، وتوصل إلى فريق TechFix على واتساب.">
++<meta name="twitter:image" content="https://techfixeg.surge.sh/assets/brand/logo-app.png">
+ <meta name="theme-color" content="#0C3547">
+ <link rel="icon" href="assets/brand/favicon.png">
+ <link rel="stylesheet" href="css/techfix.css">
+--- a/js_public.js
++++ b/js/public.js
+@@ -6,13 +6,13 @@
+   const brand = (cls = '') => `<a class="brandmark ${cls}" href="${TF.root}index.html"><img src="${TF.root}assets/brand/logo-app.png" alt=""><span>Tech<b>Fix</b></span></a>`;
+   const pubNav = (cur) => {
+     const m = TF.me();
+-    return `<header class="pubnav"><div class="wrap nav__in">${brand()}<nav class="nav__links" aria-label="التنقل"><a href="${TF.root}index.html#services" ${cur === 'home' ? '' : ''}>الخدمات</a><a href="${TF.root}index.html#how">كيف تعمل المنصة</a><a href="${TF.root}index.html#engineers">للمهندسين</a><a href="${TF.root}shop/index.html" ${cur === 'shop' ? 'aria-current="page"' : ''}>المتجر</a><a href="${TF.root}demo.html" ${cur === 'demo' ? 'aria-current="page"' : ''}>اللوحات التجريبية</a><a href="${TF.root}guide.html" ${cur === 'guide' ? 'aria-current="page"' : ''}>خريطة الصفحات</a></nav>
++    return `<header class="pubnav"><div class="wrap nav__in">${brand()}<nav class="nav__links" aria-label="التنقل"><a href="${TF.root}index.html#services" ${cur === 'home' ? '' : ''}>الخدمات</a><a href="${TF.root}index.html#how">كيف تعمل المنصة</a><a href="${TF.root}index.html#engineers">للمهندسين</a><a href="${TF.root}shop/index.html" ${cur === 'shop' ? 'aria-current="page"' : ''}>المتجر</a></nav>
+     <div class="nav__end"><button class="iconbtn" data-act="theme" aria-label="تبديل المظهر">${ic('moon')}</button>${m ? `<a class="btn btn--solid btn--sm" href="${TF.home(m.role)}">${m.role === 'admin' ? 'لوحة الإدارة' : 'حسابي'}</a>` : `<a class="btn btn--ghost btn--sm" href="${TF.root}shop/index.html" aria-label="المتجر" ${cur === 'shop' ? 'aria-current="page"' : ''}>${ic('store')}<span class="nav__txt">المتجر</span></a><a class="btn btn--ghost btn--sm" href="${TF.root}login.html">تسجيل الدخول</a><a class="btn btn--primary btn--sm" href="${TF.root}early.html">التسجيل المبكر</a>`}</div></div></header>`;
+   };
+   const footer = () => `<footer class="footer"><div class="wrap"><div class="footer__grid"><div>${brand()}<p class="mt0" style="color:var(--side-ink);max-width:28em">منصة تربط العملاء بمهندسين وفنيين موثقين لتركيب وصيانة الأنظمة التقنية. نبدأ في ${esc(TF.get().settings.city)}.</p></div>
+     <div><h4>الخدمات</h4><ul>${SV.map(([k, v]) => `<li><a href="${TF.root}customer/new-request.html?svc=${k}">${v.name}</a></li>`).join('')}</ul></div>
+-    <div><h4>للعملاء</h4><ul><li><a href="${TF.root}early.html">التسجيل المبكر</a></li><li><a href="${TF.root}customer/new-request.html">اطلب خدمة</a></li><li><a href="${TF.root}login.html">تسجيل الدخول</a></li><li><a href="${TF.root}demo.html">اللوحات التجريبية</a></li><li><a href="${TF.root}shop/index.html">المتجر</a></li></ul></div>
+-    <div><h4>للمهندسين</h4><ul><li><a href="${TF.root}early.html">سجّل كمهندس</a></li><li><a href="${TF.root}register.html?type=engineer">انضم كمهندس</a></li><li><a href="${TF.root}engineer/home.html">لوحة المهندس</a></li></ul></div></div><p class="mt-lg xs" style="color:var(--side-ink)">© TechFix — نموذج تجريبي للواجهة.</p></div></footer>`;
++    <div><h4>للعملاء</h4><ul><li><a href="${TF.root}early.html">التسجيل المبكر</a></li><li><a href="${TF.root}customer/new-request.html">اطلب خدمة</a></li><li><a href="${TF.root}login.html">تسجيل الدخول</a></li><li><a href="${TF.root}shop/index.html">المتجر</a></li></ul></div>
++    <div><h4>للمهندسين</h4><ul><li><a href="${TF.root}early.html">سجّل كمهندس</a></li><li><a href="${TF.root}register.html?type=engineer">انضم كمهندس</a></li><li><a href="${TF.root}engineer/home.html">لوحة المهندس</a></li></ul></div></div><p class="mt-lg xs" style="color:var(--side-ink)">© TechFix — جميع الحقوق محفوظة.</p></div></footer>`;
+ 
+   TF.pubNav = pubNav;
+   TF.pubFooter = footer;
+@@ -23,16 +23,13 @@
+     render() {
+       return `${pubNav('home')}
+       <section class="hero"><div class="wrap hero__in"><div><h1>فني موثق لكل جهاز تقني في بيتك أو محلك</h1><p class="lead">اطلب خدمة تركيب أو صيانة، اختر المهندس الأنسب من ترشيحاتنا، واعرف السعر بالتفصيل قبل أن يبدأ أي عمل.</p>
+-        <div class="row row--wrap" style="margin-top:18px"><a class="btn btn--primary" href="${TF.root}early.html">${ic('clipboard-check')} سجّل مبكرًا</a><a class="btn btn--ghost" style="border-color:rgba(255,255,255,.35);color:#EAF4F6" href="${TF.root}demo.html">${ic('layout-dashboard')} اللوحات التجريبية</a></div>
++        <div class="row row--wrap" style="margin-top:18px"><a class="btn btn--primary" href="${TF.root}early.html">${ic('clipboard-check')} سجّل مبكرًا</a></div>
+         <div class="composer"><h3 style="margin-bottom:10px">ما الخدمة التي تحتاجها؟</h3><div class="svc-pick">${SV.map(([k, v]) => `<a class="svc-tile" href="${TF.root}customer/new-request.html?svc=${k}">${ic(v.icon)}<b>${v.name}</b></a>`).join('')}</div></div></div>
+-        <div class="stack" aria-hidden="false"><div class="ticket ticket--accent" style="color:var(--ink)"><div class="ticket__body"><div class="row between"><b>عرض سعر — تركيب كاميرات</b><span class="chip chip--ok">موثق</span></div><table class="table items mt0" style="font-size:14px"><tbody><tr><td>أجر التركيب والإعداد</td><td class="num">700</td></tr><tr><td>كابلات ومصدر طاقة</td><td class="num">1,000</td></tr><tr><td>تمديد وتثبيت</td><td class="num">500</td></tr></tbody></table></div><div class="ticket__cut"></div><div class="ticket__body row between"><span class="muted">الإجمالي قبل أن تبدأ</span><b style="font-size:22px">2,200 ج.م</b></div></div></div></div></section>
++        <div class="stack" aria-hidden="false"><div class="ticket ticket--accent" style="color:var(--ink)"><div class="ticket__body"><div class="row between"><b>نموذج عرض سعر — تركيب كاميرات</b><span class="chip" style="background:var(--brand-soft);color:var(--brand-strong)">نموذج توضيحي</span></div><p class="hint" style="margin:6px 0 10px;color:var(--brand-strong);font-weight:700;font-size:13px">نموذج توضيحي — السعر النهائي بيتحدد في عرض مكتوب بعد المعاينة</p><table class="table items mt0" style="font-size:14px"><tbody><tr><td>أجر التركيب والإعداد</td><td class="num">700</td></tr><tr><td>كابلات ومصدر طاقة</td><td class="num">1,000</td></tr><tr><td>تمديد وتثبيت</td><td class="num">500</td></tr></tbody></table></div><div class="ticket__cut"></div><div class="ticket__body row between"><span class="muted">إجمالي المثال</span><b style="font-size:22px">2,200 ج.م</b></div></div></div></div></section>
+       <section class="section"><div class="wrap"><div class="pillars"><div><h3>${ic('badge-check')} مهندسون موثقون</h3><p class="muted">تراجع الإدارة بيانات كل مهندس قبل أن يستقبل أي طلب، وتقييمات العملاء السابقين ظاهرة في ملفه.</p></div><div><h3>${ic('receipt')} سعر واضح قبل التنفيذ</h3><p class="muted">المهندس يرسل عرضا مفصلًا بالأجر والخامات. لا يبدأ العمل قبل موافقتك.</p></div><div><h3>${ic('map-pin')} الأقرب والأنسب لك</h3><p class="muted">نرتب المهندسين حسب التخصص والقرب والتوفر والتقييم، وتختار بنفسك.</p></div></div></div></section>
+       <section class="section section--alt" id="services"><div class="wrap"><div class="section__head"><h2>خدماتنا</h2><p>أربعة تخصصات نغطيها حاليًا.</p></div><div class="grid auto">${SV.map(([k, v]) => `<a class="svc-card" href="${TF.root}customer/new-request.html?svc=${k}">${ic(v.icon)}<h3>${v.name}</h3><ul>${v.subs.map((s) => `<li>${s}</li>`).join('')}</ul></a>`).join('')}</div></div></section>
+       <section class="section" id="how"><div class="wrap"><div class="section__head"><h2>كيف تعمل المنصة</h2></div><div class="hrail" data-n=""><div data-n="1">اطلب الخدمة<br><span class="muted xs">اختر الخدمة وصف احتياجك وموقعك</span></div><div data-n="2">اختر مهندسك<br><span class="muted xs">من ترشيحات مرتبة حسب الأنسب لك</span></div><div data-n="3">راجع عرض السعر<br><span class="muted xs">بنود مفصلة، توافق عليها أو ترفضها</span></div><div data-n="4">نفذ وادفع<br><span class="muted xs">نقدا بعد الانتهاء أو إلكترونيا</span></div><div data-n="5">قيم التجربة<br><span class="muted xs">لتساعد غيرك على الاختيار</span></div></div></div></section>
+-      <section class="section" id="demo"><div class="wrap stack"><div class="section__head"><h2>جرّب المنصة قبل الإطلاق</h2><p>لوحتان تجريبيتان ببيانات وهمية: واحدة للعميل وواحدة للمهندس. تفتحان بدون حساب.</p></div><div class="grid auto">
+-        <div class="card stack"><div class="row between"><h3 class="row" style="gap:8px;margin:0">${ic('user')} لوحة العميل</h3><span class="chip chip--live">تجريبي</span></div><p class="muted sm mt0">اطلب خدمة، راجع عروض الأسعار، تابع الطلب حتى الإنجاز، وقيم المهندس.</p><div class="row row--wrap"><button class="btn btn--primary btn--sm" data-act="demo-role" data-role="customer">افتح لوحة العميل</button></div></div>
+-        <div class="card stack"><div class="row between"><h3 class="row" style="gap:8px;margin:0">${ic('wrench')} لوحة المهندس</h3><span class="chip chip--live">تجريبي</span></div><p class="muted sm mt0">استقبل الطلبات في تخصصك، أرسل عرض سعر، تابع أرباحك، وأدر متجرك.</p><div class="row row--wrap"><button class="btn btn--primary btn--sm" data-act="demo-role" data-role="engineer">افتح لوحة المهندس</button></div></div>
+-      </div><p class="sm"><a href="${TF.root}demo.html">تفاصيل اللوحات التجريبية وما هو حقيقي وما هو محاكاة</a></p></div></section>
++      <section class="section" id="preview"><div class="wrap"><div class="section__head"><h2>شوف المنصة من جوه</h2><p>لوحة العميل ولوحة المهندس ببيانات توضيحية، تفتح بدون حساب.</p></div><div class="card stack" style="max-width:680px"><div class="row between"><h3 style="margin:0">عرض توضيحي للوحات</h3><span class="chip chip--live">بيانات توضيحية</span></div><p class="muted sm mt0">اطلب خدمة، راجع عرض سعر، تابع الطلب حتى الإنجاز، وشوف لوحة المهندس من ناحية التخصصات والأرباح. كل الأسماء والأرقام هنا للعرض فقط.</p><div class="row row--wrap"><a class="btn btn--ghost" href="${TF.root}demo.html">${ic('layout-dashboard')} افتح العرض التوضيحي</a></div></div></div></section>
+       <section class="section section--alt" id="engineers"><div class="wrap row row--wrap between" style="gap:20px"><div style="max-width:560px"><h2>أنت مهندس أو فني؟</h2><p class="muted mt0">احصل على عملاء جدد من منطقتك، وملف مهني بتقييماتك، وأدوات لإدارة الطلبات وعروض الأسعار. ويمكنك إدارة متجرك ومنتجاتك وطلبات الشراء من لوحة المهندس.</p></div><a class="btn btn--primary" href="${TF.root}register.html?type=engineer">انضم كمهندس</a></div></section>${footer()}`;
+     },
+   };
+@@ -108,7 +105,6 @@
+               ${step(4, 'نتواصل معك', 'عند فتح التسجيل أو قبل بدء العمل في منطقتك.')}
+             </ol></div>
+             <div class="card card--flat stack stack--sm"><b class="row" style="gap:8px">${ic('lock')} بياناتك</b><span class="sm muted">لا يوجد خادم ولا قاعدة بيانات. بياناتك تبقى في متصفحك حتى ترسلها من واتساب، ولا تُنشر على الموقع.</span></div>
+-            <div class="card stack stack--sm"><b class="row" style="gap:8px">${ic('layout-dashboard')} عايز تشوف المنصة؟</b><span class="sm muted">لوحة تجريبية للعميل وأخرى للمهندس ببيانات وهمية.</span><a class="btn btn--ghost btn--sm" href="${TF.root}demo.html">اللوحات التجريبية</a></div>
+           </aside>
+         </div>
+       </main>${footer()}`;
+--- a/js_techfix.js
++++ b/js/techfix.js
+@@ -2149,6 +2149,8 @@
+   };
+   function demoBar() {
+     if ($(".demobar")) $(".demobar").remove();
++    // شريط الأدوات التجريبية يظهر فقط داخل صفحات العرض التجريبي وقشرة الأدوار، لا في الموقع العام
++    if (!PAGE || (!PAGE.app && document.body.dataset.page !== "demo")) return;
+     try {
+       if (localStorage.getItem("tf.demo.hide") === "1") return;
+     } catch (e) {}
